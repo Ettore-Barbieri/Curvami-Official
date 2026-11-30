@@ -20,7 +20,8 @@ namespace Enrichment {
         bool is_valid = false;
     };
 
-    inline IndicatorData evaluateIndicator(const Eigen::Vector2d& P, const FoldLine& fold) {
+    // tol: a point within tol of the cut counts as on it (is_valid = false, f = 0).
+    inline IndicatorData evaluateIndicator(const Eigen::Vector2d& P, const FoldLine& fold, double tol = 1e-12) {
         IndicatorData out;
         out.d = std::numeric_limits<double>::infinity();
         
@@ -59,7 +60,7 @@ namespace Enrichment {
             }
         }
 
-        out.is_valid = (out.d > 1e-12);
+        out.is_valid = (out.d > tol);
         if (!out.is_valid) {
             out.f = 0.0; out.grad_f.setZero(); out.hess_f.setZero();
             return out;

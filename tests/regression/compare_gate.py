@@ -100,7 +100,7 @@ def compare_case(name, A, B, tol):
         for k in ka:
             acc(f"{k} data", rel(fa[k][()], fb[k][()]))
             aa, ab = fa[k].attrs, fb[k].attrs
-            if set(aa.keys()) != set(ab.keys()) - NEW_ATTRS:
+            if set(aa.keys()) - NEW_ATTRS != set(ab.keys()) - NEW_ATTRS:
                 notes.append(f"    {k}: attribute sets differ")
                 worst = np.inf
             for at in aa.keys():

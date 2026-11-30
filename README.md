@@ -104,7 +104,7 @@ builds field by field. See its README.
 
 If you use Curvami, please cite the software and the papers that describe it:
 
-- E. Barbieri, Curvami, version 1.0.0 (2026), Zenodo.
+- E. Barbieri, Curvami, version 1.0.1 (2026), Zenodo.
   https://doi.org/10.5281/zenodo.23941187
 - E. Barbieri, *Creases in the light of fracture mechanics*, submitted (2026).
   It introduces the Kirchhoff–Love formulation in this code. The paper's own code

@@ -84,12 +84,19 @@ namespace GlobalRKPM {
         }
 
         // Apply crease visibility. This remains per interaction, but without shared writes.
+        // A node within node_tol of a cut (a node on the crease row, or at a tip) is on
+        // it: f = 0, the default side +1. The tolerance is relative to the nodal spacing
+        // (rho = (order + 3) h, MeshUtils::computeSupportRadius); with the absolute 1e-12,
+        // mesh round-off of order 1e-12 decided the side of such nodes, differently from
+        // node to node and from step to step. Gauss points keep the 1e-12 test: none lies
+        // that close to a cut (split and fold points sit 1e-7 off).
+        const double node_tol = 1e-8 * rho / static_cast<double>(order + 3);
         #pragma omp parallel for schedule(static)
         for (long long ii = 0; ii < static_cast<long long>(nnz); ++ii) {
             const size_t i = static_cast<size_t>(ii);
             for (const auto& crease : creases) {
                 auto iG = Enrichment::evaluateIndicator(gps[ig[i]].X_ref, crease);
-                auto iN = Enrichment::evaluateIndicator(nodes[js[i]].X_ref, crease);
+                auto iN = Enrichment::evaluateIndicator(nodes[js[i]].X_ref, crease, node_tol);
                 const double sn = (iN.f >= 0.0) ? 1.0 : -1.0;
                 const double W  = 0.5 * (1.0 + sn * iG.f);
                 const Eigen::Vector2d dW = 0.5 * sn * iG.grad_f * rho;
