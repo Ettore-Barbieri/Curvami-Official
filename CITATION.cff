@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "Curvami: meshfree Kirchhoff-Love plates and shells with creases"
 version: 1.0.1
-doi: 10.5281/zenodo.23941187
+doi: 10.5281/zenodo.24696864
 date-released: 2026-12-01
 repository-code: "https://github.com/Ettore-Barbieri/Curvami-Official"
 license: MIT

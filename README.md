@@ -1,6 +1,6 @@
 # Curvami
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23941187.svg)](https://doi.org/10.5281/zenodo.23941187)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24696864.svg)](https://doi.org/10.5281/zenodo.24696864)
 
 Curvami is a meshfree solver for thin plates and shells with folds. It models
 Kirchhoff–Love plates and shells under large rotations, using reproducing-kernel
@@ -105,7 +105,7 @@ builds field by field. See its README.
 If you use Curvami, please cite the software and the papers that describe it:
 
 - E. Barbieri, Curvami, version 1.0.1 (2026), Zenodo.
-  https://doi.org/10.5281/zenodo.23941187
+  https://doi.org/10.5281/zenodo.24696864
 - E. Barbieri, *Creases in the light of fracture mechanics*, submitted (2026).
   It introduces the Kirchhoff–Love formulation in this code. The paper's own code
   and data (analytical solutions, the processed Curvami output of its Section 8 and
