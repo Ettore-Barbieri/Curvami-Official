@@ -110,7 +110,7 @@ If you use Curvami, please cite the software and the papers that describe it:
   It introduces the Kirchhoff–Love formulation in this code. The paper's own code
   and data (analytical solutions, the processed Curvami output of its Section 8 and
   the figure scripts) are archived separately, in `crease-fracture-mechanics`:
-  https://doi.org/10.5281/zenodo.23941165
+  https://doi.org/10.5281/zenodo.24697026
 - E. Barbieri, *Structural instabilities in active and passive self-folding: how
   many creases must be driven to flat-fold a degree-four vertex?*, submitted (2026).
 
