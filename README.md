@@ -1,6 +1,6 @@
 # Curvami
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24696864.svg)](https://doi.org/10.5281/zenodo.24696864)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23941186.svg)](https://doi.org/10.5281/zenodo.23941186)
 
 Curvami is a meshfree solver for thin plates and shells with folds. It models
 Kirchhoff–Love plates and shells under large rotations, using reproducing-kernel
