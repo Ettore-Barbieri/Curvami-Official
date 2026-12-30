@@ -16,3 +16,15 @@ keywords:
   - Kirchhoff-Love
   - origami
   - creases
+references:
+  - type: article
+    authors:
+      - family-names: Barbieri
+        given-names: Ettore
+    title: "Creases in the light of fracture mechanics"
+    journal: "Journal of the Mechanics and Physics of Solids"
+    volume: 220
+    start: 106979
+    year: 2027
+    month: 2
+    doi: 10.1016/j.jmps.2026.106979
