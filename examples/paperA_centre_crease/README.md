@@ -1,7 +1,8 @@
 # Centre crease grown in a square sheet (Paper A, Section 8)
 
-These are the inputs of the centre-crease runs in *Creases in the light of fracture
-mechanics*, Section 8.
+These are the inputs of the centre-crease runs in Section 8 of E. Barbieri, *Creases in
+the light of fracture mechanics*, J. Mech. Phys. Solids 220 (2027) 106979,
+https://doi.org/10.1016/j.jmps.2026.106979.
 
 **Set-up**
 - **Sheet:** [−1, 1]², 80 × 80 cells (`CB_n80.geo`, `CB_n80.msh`). E = 9.6 × 10⁷,

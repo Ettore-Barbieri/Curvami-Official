@@ -106,11 +106,12 @@ If you use Curvami, please cite the software and the papers that describe it:
 
 - E. Barbieri, Curvami, version 1.0.1 (2026), Zenodo.
   https://doi.org/10.5281/zenodo.24696864
-- E. Barbieri, *Creases in the light of fracture mechanics*, submitted (2026).
+- E. Barbieri, *Creases in the light of fracture mechanics*, Journal of the
+  Mechanics and Physics of Solids 220 (2027) 106979. https://doi.org/10.1016/j.jmps.2026.106979
   It introduces the Kirchhoff–Love formulation in this code. The paper's own code
   and data (analytical solutions, the processed Curvami output of its Section 8 and
   the figure scripts) are archived separately, in `crease-fracture-mechanics`:
-  https://doi.org/10.5281/zenodo.24697026
+  https://doi.org/10.5281/zenodo.24736002 (version 1.1.1)
 - E. Barbieri, *Structural instabilities in active and passive self-folding: how
   many creases must be driven to flat-fold a degree-four vertex?*, submitted (2026).
 
